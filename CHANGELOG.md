@@ -1,3 +1,10 @@
+## [3.0.40](https://github.com/eik-lib/semantic-release/compare/v3.0.39...v3.0.40) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @eik/cli to v3.2.6 ([#150](https://github.com/eik-lib/semantic-release/issues/150)) ([11e3ba3](https://github.com/eik-lib/semantic-release/commit/11e3ba39204b4a29ce24ac30672f3fcd809adb81))
+
 ## [3.0.39](https://github.com/eik-lib/semantic-release/compare/v3.0.38...v3.0.39) (2026-11-23)
 
 
